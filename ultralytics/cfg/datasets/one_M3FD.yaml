@@ -1,8 +1,0 @@
-train:  data/M3FD/images/infrared/train  # 16551 images
-val:  data/M3FD/images/infrared/val # 4952 images
-
-# number of classes
-nc: 6
-
-# class names
-names: ['People', 'Car', 'Bus','Lamp','Motorcycle', 'Truck']
