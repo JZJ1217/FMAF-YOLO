@@ -1865,23 +1865,6 @@ class DWConvblock(nn.Module):
         return x
 
 
-# class ADD(nn.Module):
-#     # Stortcut a list of tensors along dimension
-#     def __init__(self, alpha=0.5):
-#         super(ADD, self).__init__()
-#         self.a = alpha
-#
-#     def forward(self, x):
-#         # 调试代码示例
-#
-#         print(f"Layer {self.layer_index} input shape: {x.shape}")
-#         # ...原有逻辑...
-#
-#         x1, x2 = x[0], x[1]
-#         out = torch.add(x1, x2, alpha=self.a)
-#         print(f"Layer {self.layer_index} output shape: {out.shape}")
-#         return out
-
 
 class ADD(nn.Module):
     def __init__(self, a=1.0):
