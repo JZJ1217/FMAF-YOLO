@@ -21,8 +21,7 @@ from ultralytics.nn.modules.rep_block import conv_bn
 
 # https://blog.csdn.net/m0_63774211?type=lately
 from ultralytics.nn.modules.block import Bottleneck, C2f, C3k, C3k2
-##################################Transformer############################################
-# 多头交叉注意力机制
+##################################Transformer#########################
 class MultiHeadCrossAttention(nn.Module):
     def __init__(self, model_dim, num_heads):
         super(MultiHeadCrossAttention, self).__init__()
@@ -861,7 +860,7 @@ class C3k2_MLCA(C3k2):
 
 
 ######################################## DySample-CA start ########################################
-#D:\ultralytics-yolo11-main\ultralytics\cfg\models\11\yolo11-dysample.yaml
+
 class ChannelAttention(nn.Module):
     def __init__(self, in_planes, ratio=16):
         super(ChannelAttention, self).__init__()
